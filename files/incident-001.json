@@ -1,0 +1,8 @@
+{
+  "id": "incident-001",
+  "message": "TypeError: Cannot read properties of undefined (reading 'name')",
+  "file": "src/components/UserProfile.tsx",
+  "line": 18,
+  "occurrences": 42,
+  "environment": "production"
+}
